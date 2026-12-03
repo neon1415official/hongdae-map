@@ -1,0 +1,1787 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9126,
+          37.5487
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 71,
+        "road_address": "양화로 36",
+        "detail_location": "양화로 36 할리스 옆 공원",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9138,
+          37.5494
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 72,
+        "road_address": "양화로50",
+        "detail_location": "양화로50바이모노(합정역 5번출구앞)",
+        "place_type": "지하철역 입구",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9139,
+          37.5495
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 73,
+        "road_address": "양화로50",
+        "detail_location": "양화로50바이모노(합정역 5번출구앞) #2",
+        "place_type": "지하철역 입구",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2024년 설치",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9152,
+          37.5504
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 74,
+        "road_address": "양화로68",
+        "detail_location": "양화로68한동빌딩(합정역 3번출구 앞)",
+        "place_type": "지하철역 입구",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9153,
+          37.5505
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 75,
+        "road_address": "양화로68",
+        "detail_location": "양화로68한동빌딩(합정역 3번출구 앞)",
+        "place_type": "지하철역 입구",
+        "waste_stream": "재활용쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9176,
+          37.5521
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 76,
+        "road_address": "양화로100",
+        "detail_location": "양화로100버거킹",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9181,
+          37.5526
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 77,
+        "road_address": "양화로100-2",
+        "detail_location": "양화로 100-2 버스중앙차로14-014",
+        "place_type": "정류소(버스 중앙차로)",
+        "waste_stream": "재활용쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9207,
+          37.5543
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 78,
+        "road_address": "양화로136",
+        "detail_location": "양화로136",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "재활용쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9208,
+          37.5544
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 79,
+        "road_address": "양화로136",
+        "detail_location": "양화로136",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9211,
+          37.5546
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 80,
+        "road_address": "양화로136",
+        "detail_location": "양화로136횡단보도",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "재활용쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9212,
+          37.5547
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 81,
+        "road_address": "양화로136",
+        "detail_location": "양화로136횡단보도",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9242,
+          37.5568
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 82,
+        "road_address": "양화로18길3",
+        "detail_location": "홍대입구역8번출구",
+        "place_type": "지하철역 입구",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9243,
+          37.5569
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 83,
+        "road_address": "양화로18길3",
+        "detail_location": "홍대입구역8번출구",
+        "place_type": "지하철역 입구",
+        "waste_stream": "재활용쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9234,
+          37.5566
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 84,
+        "road_address": "동교동155-55",
+        "detail_location": "홍대입구역8번출구 버스중앙차로14-016",
+        "place_type": "정류소(버스 중앙차로)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9235,
+          37.5567
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 85,
+        "road_address": "동교동155-55",
+        "detail_location": "홍대입구역8번출구 버스중앙차로14-016",
+        "place_type": "정류소(버스 중앙차로)",
+        "waste_stream": "재활용쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9255,
+          37.5579
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 86,
+        "road_address": "양화로188",
+        "detail_location": "홍대입구역4번출구ak백화점횡단보도",
+        "place_type": "지하철역 입구",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9256,
+          37.558
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 87,
+        "road_address": "양화로188",
+        "detail_location": "홍대입구역4번출구ak백화점횡단보도 #2",
+        "place_type": "지하철역 입구",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2024년 설치",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9249,
+          37.5582
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 91,
+        "road_address": "양화로183",
+        "detail_location": "양화로183 홍익인간오피스텔",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "재활용쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.925,
+          37.5583
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 92,
+        "road_address": "양화로183",
+        "detail_location": "양화로183 홍익인간오피스텔",
+        "place_type": "지하철역 입구",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9238,
+          37.5574
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 93,
+        "road_address": "양화로171",
+        "detail_location": "양화로171삼성스토어 횡단보도앞",
+        "place_type": "지하철역 입구",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.923,
+          37.5563
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 94,
+        "road_address": "동교동155-55",
+        "detail_location": "홍대입구역8번출구 버스중앙차로14-015",
+        "place_type": "정류소(버스 중앙차로)",
+        "waste_stream": "재활용쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9231,
+          37.5564
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 95,
+        "road_address": "동교동 165-5",
+        "detail_location": "홍대입구역8번출구 버스중앙차로14-015",
+        "place_type": "정류소(버스 중앙차로)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9221,
+          37.5558
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 96,
+        "road_address": "양화로153",
+        "detail_location": "양화로153홍대입구1번출구",
+        "place_type": "지하철역 입구",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9198,
+          37.5542
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 97,
+        "road_address": "양화로129",
+        "detail_location": "양화로129 맘스터치",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9189,
+          37.5535
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 98,
+        "road_address": "양화로119",
+        "detail_location": "양화로119메디람한방병원",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9178,
+          37.5524
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 99,
+        "road_address": "양화로100-2",
+        "detail_location": "양화로 버스중앙차로14-013",
+        "place_type": "정류소(버스 중앙차로)",
+        "waste_stream": "재활용쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.918,
+          37.5528
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 100,
+        "road_address": "양화로107",
+        "detail_location": "양화로107카사미아(스타벅스앞)",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9171,
+          37.5521
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 101,
+        "road_address": "양화로99",
+        "detail_location": "양화로99백년욱일집 횡단보도(지산한의원앞)",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9148,
+          37.5506
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 102,
+        "road_address": "양화로68",
+        "detail_location": "양화로69합정역2번출구(3번출구)",
+        "place_type": "지하철역 입구",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9149,
+          37.5507
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 103,
+        "road_address": "양화로68",
+        "detail_location": "양화로69합정역2번출구(3번출구)",
+        "place_type": "지하철역 입구",
+        "waste_stream": "재활용쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9139,
+          37.5499
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 104,
+        "road_address": "양화로57",
+        "detail_location": "양화로57합정역버스정류장14-895",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9122,
+          37.5488
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 105,
+        "road_address": "양화로 33-1",
+        "detail_location": "합정역8번출구",
+        "place_type": "지하철역 입구",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9123,
+          37.5489
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 106,
+        "road_address": "양화로 33-1",
+        "detail_location": "합정역 8번 출구 횡단보도 앞",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "재활용쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9118,
+          37.5484
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 107,
+        "road_address": "양화로29",
+        "detail_location": "양화로29(배전반옆) 아람광고 앞",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9119,
+          37.5485
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 108,
+        "road_address": "양화로29",
+        "detail_location": "양화로29(배전반옆) 아람광고 앞",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "재활용쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9184,
+          37.5529
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 249,
+        "road_address": "양화로100-2",
+        "detail_location": "홍대입구역 사거리, 횡단보도 앞",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9185,
+          37.553
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 250,
+        "road_address": "양화로100-2",
+        "detail_location": "홍대입구역 사거리, 버스정류장(14-832) 앞",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2023년 교체",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9252,
+          37.5468
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 109,
+        "road_address": "독막로",
+        "detail_location": "독막로 서강초등학교 버스정류장14-670",
+        "place_type": "정류소(버스 가로변)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9235,
+          37.5477
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 110,
+        "road_address": "독막로101",
+        "detail_location": "독막로101횡단보도앞(br 오피스텔앞)",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9224,
+          37.5479
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 111,
+        "road_address": "독막로63",
+        "detail_location": "독막로93 상수역2번출구",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9212,
+          37.5478
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 112,
+        "road_address": "독막로74",
+        "detail_location": "독막로74김가농축산(한빛부동산앞)",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9182,
+          37.5482
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 114,
+        "road_address": "독막로37",
+        "detail_location": "독막로37 (서울화력발전소입구역)버스정류장14-121",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9179,
+          37.5481
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 115,
+        "road_address": "독막로 36",
+        "detail_location": "독막로36 버스정류장14-122",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9158,
+          37.5484
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 116,
+        "road_address": "독막로 16",
+        "detail_location": "독막로16보성사 앞",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9144,
+          37.5486
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 117,
+        "road_address": "독막로5",
+        "detail_location": "독막로5합정역6번출구",
+        "place_type": "지하철역 입구",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9145,
+          37.5487
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 118,
+        "road_address": "독막로5",
+        "detail_location": "독막로5합정역6번출구",
+        "place_type": "지하철역 입구",
+        "waste_stream": "재활용쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9244,
+          37.5471
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 248,
+        "road_address": "상수동1-3",
+        "detail_location": "독막로 래미안밤섬아파트 서강육교 앞 버스정류장(14-126)",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9233,
+          37.5497
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 119,
+        "road_address": "와우산로55",
+        "detail_location": "와우산로55 (극동방송국역)버스정류장14-231",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9236,
+          37.5498
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 120,
+        "road_address": "와우산로56",
+        "detail_location": "극동방송 버스정류장14-230(우리은행 홍익대지점앞)",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9268,
+          37.5546
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 123,
+        "road_address": "와우산로121",
+        "detail_location": "와우산로121삼진제약버스정류장(14-283)",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9288,
+          37.5559
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 124,
+        "road_address": "와우산로157",
+        "detail_location": "와우산로157산울림소극장앞 버스정류장(14-235)",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9197,
+          37.5519
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 253,
+        "road_address": "잔다리로40",
+        "detail_location": "잔다리로40 gs마트 앞",
+        "place_type": "도로변(횡단보도 포함)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9258,
+          37.5612
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 88,
+        "road_address": "연희로43",
+        "detail_location": "연남동 버스정류장14-226",
+        "place_type": "정류소(버스 가로변)",
+        "waste_stream": "일반쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9259,
+          37.5613
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Retained_Perimeter_Bin",
+        "serial_no": 89,
+        "road_address": "연희로 43",
+        "detail_location": "연남동 버스정류장14-226",
+        "place_type": "정류소(버스 가로변)",
+        "waste_stream": "재활용쓰레기",
+        "install_year": "2018년 이전",
+        "has_liquid_drain": false,
+        "status": "Retained on Perimeter Road (Subway/Bus Stop)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9252,
+          37.5586
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-01",
+        "placement_tier": "Tier 1: Cafe Decay Interceptor",
+        "location_description": "Gyeongui Line Forest Park (Yeontral Park) South Exit Crosswalk",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 250,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9239,
+          37.5602
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-02",
+        "placement_tier": "Tier 1: Cafe Decay Interceptor",
+        "location_description": "Yeonnam-ro 1-gil / Donggyo-ro Cafe Alley Exit",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 250,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9228,
+          37.5622
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-03",
+        "placement_tier": "Tier 1: Cafe Decay Interceptor",
+        "location_description": "Yeonnam-ro 7-gil Patrol Hotspot Interceptor",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 250,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9266,
+          37.5608
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-04",
+        "placement_tier": "Tier 1: Cafe Decay Interceptor",
+        "location_description": "Donggyo-ro 46-gil (Yeonnam Mirosil Cafe Exit)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 250,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9269,
+          37.5568
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-05",
+        "placement_tier": "Tier 1: Cafe Decay Interceptor",
+        "location_description": "Gyeongui Line Book Street (Exit 6 Gateway)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 250,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9207,
+          37.5488
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-06",
+        "placement_tier": "Tier 1: Cafe Decay Interceptor",
+        "location_description": "Sangsu Cafe Street North Entry (Eoulmadang-ro 2-gil)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 250,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9178,
+          37.5494
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-07",
+        "placement_tier": "Tier 1: Cafe Decay Interceptor",
+        "location_description": "Dokmak-ro 7-gil / Hapjeong Cafe Alley Midpoint",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 250,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9136,
+          37.5473
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-08",
+        "placement_tier": "Tier 1: Cafe Decay Interceptor",
+        "location_description": "Seongji-gil Cafe Corridor Node (Hapjeong Exit 7)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 250,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9239,
+          37.5561
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-09",
+        "placement_tier": "Tier 2: Red Road 85m Spine Grid",
+        "location_description": "Red Road R6 North Gateway (Exit 8/9 Connection)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 50,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9232,
+          37.5554
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-10",
+        "placement_tier": "Tier 2: Red Road 85m Spine Grid",
+        "location_description": "Red Road R5 Busking Zone North (Eoulmadang-ro 144)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 50,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9225,
+          37.5548
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-11",
+        "placement_tier": "Tier 2: Red Road 85m Spine Grid",
+        "location_description": "Red Road R4 Dance Area Center (Eoulmadang-ro 130)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 50,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9221,
+          37.5542
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-12",
+        "placement_tier": "Tier 2: Red Road 85m Spine Grid",
+        "location_description": "Red Road R3 Hongik-ro Crossroads (Upgrade Existing #251/252 to Dual+Liquid)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 50,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9216,
+          37.5534
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-13",
+        "placement_tier": "Tier 2: Red Road 85m Spine Grid",
+        "location_description": "Red Road R3 Retail/Photo-Booth Alley Junction (Eoulmadang-ro 94)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 50,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9211,
+          37.5512
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-14",
+        "placement_tier": "Tier 2: Red Road 85m Spine Grid",
+        "location_description": "Red Road R2 KT&G Sangsangmadang Plaza Node (Eoulmadang-ro 65)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 50,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9207,
+          37.5499
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-15",
+        "placement_tier": "Tier 2: Red Road 85m Spine Grid",
+        "location_description": "Red Road R2 South Boutique Junction (Eoulmadang-ro 45)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 50,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9203,
+          37.5481
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-16",
+        "placement_tier": "Tier 2: Red Road 85m Spine Grid",
+        "location_description": "Red Road R1 Sangsu Terminal Plaza (Upgrade #113 to Dual+Liquid)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 50,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9234,
+          37.5547
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-17",
+        "placement_tier": "Tier 3: Interior Hotspot Node",
+        "location_description": "Hongik-ro 5-an-gil Food Street North (Patrol Zone #6)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 50,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9229,
+          37.5538
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-18",
+        "placement_tier": "Tier 3: Interior Hotspot Node",
+        "location_description": "Hongik-ro 3-gil / Walking Street Midpoint",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 50,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9236,
+          37.5527
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-19",
+        "placement_tier": "Tier 3: Interior Hotspot Node",
+        "location_description": "Hongik Children's Park / Free Market Perimeter (Wausan-ro 21-gil)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 50,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9223,
+          37.5506
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-20",
+        "placement_tier": "Tier 3: Interior Hotspot Node",
+        "location_description": "Wausan-ro 17-gil Club Street West Entry",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 50,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9239,
+          37.5511
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-21",
+        "placement_tier": "Tier 3: Interior Hotspot Node",
+        "location_description": "Wausan-ro 71 Samgeori Pocha Corner (Upgrade #121 to Dual+Liquid)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 50,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9248,
+          37.5528
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-22",
+        "placement_tier": "Tier 3: Interior Hotspot Node",
+        "location_description": "Wausan-ro 97 Hongik Univ. Front Gate (Upgrade #122 to Dual+Liquid)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 50,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9202,
+          37.5525
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-23",
+        "placement_tier": "Tier 3: Interior Hotspot Node",
+        "location_description": "Jandari-ro 6-gil Bar/Club Intersection (Patrol Zone #9)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 50,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9189,
+          37.5506
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-24",
+        "placement_tier": "Tier 3: Interior Hotspot Node",
+        "location_description": "Jandari-ro 2-gil / Yanghwa-ro 6-gil Dining Node",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 50,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9255,
+          37.5549
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-25",
+        "placement_tier": "Tier 3: Interior Hotspot Node",
+        "location_description": "Wausan-ro 29-gil (G땡길 / Vintage Cafe Alley)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 50,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9214,
+          37.5571
+        ]
+      },
+      "properties": {
+        "layer": "AFTER_Proposed_Smart_Bin",
+        "node_id": "P-26",
+        "placement_tier": "Tier 3: Interior Hotspot Node",
+        "location_description": "World Cup Buk-ro 2-gil Donggyo Gateway (Patrol Zone #7)",
+        "waste_stream": "Dual-Stream (General + Cup/Can Recycling) + Liquid Drain Funnel",
+        "catchment_radius_m": 50,
+        "has_liquid_drain": true,
+        "status": "New/Upgraded 3-in-1 Smart Station (Gen + Cup Rec + Liquid Drain)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9238,
+          37.5515
+        ]
+      },
+      "properties": {
+        "layer": "Illegal_Dumping_Patrol_Zone",
+        "patrol_id": 2,
+        "zone_name_kr": "서울특별시 마포구 와우산로 일대",
+        "zone_name_en": "Wausan-ro Club & Univ Corridor"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9228,
+          37.5622
+        ]
+      },
+      "properties": {
+        "layer": "Illegal_Dumping_Patrol_Zone",
+        "patrol_id": 3,
+        "zone_name_kr": "서울특별시 마포구 연남로7길 일대",
+        "zone_name_en": "Yeonnam-ro 7-gil Cafe Alley"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9135,
+          37.5472
+        ]
+      },
+      "properties": {
+        "layer": "Illegal_Dumping_Patrol_Zone",
+        "patrol_id": 4,
+        "zone_name_kr": "서울특별시 마포구 성지길 일대",
+        "zone_name_en": "Seongji-gil (Hapjeong Cafe Alley)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9208,
+          37.5487
+        ]
+      },
+      "properties": {
+        "layer": "Illegal_Dumping_Patrol_Zone",
+        "patrol_id": 5,
+        "zone_name_kr": "서울특별시 마포구 어울마당로2길",
+        "zone_name_en": "Eoulmadang-ro 2-gil (Red Road South / Sangsu)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9233,
+          37.5546
+        ]
+      },
+      "properties": {
+        "layer": "Illegal_Dumping_Patrol_Zone",
+        "patrol_id": 6,
+        "zone_name_kr": "서울특별시 마포구 홍익로5안길",
+        "zone_name_en": "Hongik-ro 5-an-gil (Core Walking/Food Street)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9212,
+          37.5572
+        ]
+      },
+      "properties": {
+        "layer": "Illegal_Dumping_Patrol_Zone",
+        "patrol_id": 7,
+        "zone_name_kr": "서울특별시 마포구 월드컵북로 일대",
+        "zone_name_en": "World Cup Buk-ro (Donggyo-dong Gateway)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9195,
+          37.5481
+        ]
+      },
+      "properties": {
+        "layer": "Illegal_Dumping_Patrol_Zone",
+        "patrol_id": 8,
+        "zone_name_kr": "서울특별시 마포구 독막로 일대",
+        "zone_name_en": "Dokmak-ro (Sangsu-Hapjeong Dining Spine)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9201,
+          37.5524
+        ]
+      },
+      "properties": {
+        "layer": "Illegal_Dumping_Patrol_Zone",
+        "patrol_id": 9,
+        "zone_name_kr": "서울특별시 마포구 잔다리로 일대",
+        "zone_name_en": "Jandari-ro (Seogyo Club/Retail Corridor)"
+      }
+    }
+  ]
+}
